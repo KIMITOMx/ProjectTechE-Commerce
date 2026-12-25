@@ -1,0 +1,10 @@
+{
+  "description": "Discover and compare technology products from multiple stores in one premium marketplace, ensuring the best prices for savvy shoppers.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
